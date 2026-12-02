@@ -21,3 +21,5 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with AI
 - 💬 Ask me about AI Engineer  
 - 📫 How to reach me: sc1919483@gmail.com
+- 👯 I’m looking to collaborate on LinkedIn
+
