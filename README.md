@@ -23,4 +23,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: sc1919483@gmail.com
 - connect me on linkedIn : www.linkedin.com/in/shivamnirwan2708.
 - Looking for connect people interest in AI.
-- I looking for GenAI Project Ideas.
