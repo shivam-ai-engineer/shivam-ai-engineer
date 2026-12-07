@@ -22,4 +22,3 @@ Here are some ideas to get you started:
 - 💬 Ask me about AI Engineer 
 - 📫 How to reach me: sc1919483@gmail.com
 - connect me on linkedIn : www.linkedin.com/in/shivamnirwan2708.
-- Looking for connect people interest in AI.
