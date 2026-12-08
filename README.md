@@ -18,7 +18,6 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on AI Applications
 - 🌱 I’m currently learning GenAI, Agentic AI
-- 🤔 I’m looking for help with AI
 - 💬 Ask me about AI Engineer 
 - 📫 How to reach me: sc1919483@gmail.com
 - connect me on linkedIn : www.linkedin.com/in/shivamnirwan2708.
